@@ -1,0 +1,145 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #090919, #21164a, #101027);
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #c4b5fd;
+}
+
+.tagline {
+    color: #c4c4d4;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.music-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero > p {
+    color: #c4c4d4;
+    font-size: 17px;
+    margin-bottom: 45px;
+}
+
+.music-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 22px;
+    padding: 40px 30px;
+    max-width: 450px;
+    margin: auto;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.wave {
+    font-size: 35px;
+    color: #c4b5fd;
+    margin-bottom: 20px;
+    letter-spacing: 8px;
+}
+
+.music-card h2 {
+    margin-bottom: 15px;
+}
+
+.music-card p {
+    color: #c4c4d4;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.generate-btn,
+.download-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.generate-btn {
+    background: #8b5cf6;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.generate-btn:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
+
+.download-btn {
+    background: #312e81;
+    color: white;
+}
+
+.download-btn:hover {
+    background: #4338ca;
+    transform: translateY(-3px);
+}
+
+.format {
+    font-size: 12px;
+    margin-top: 20px;
+    margin-bottom: 0 !important;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .music-card {
+        padding: 30px 20px;
+    }
+}

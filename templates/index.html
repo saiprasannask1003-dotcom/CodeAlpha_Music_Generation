@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Music Studio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🎵 AI Music Studio</div>
+        <span class="tagline">Powered by Artificial Intelligence</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="music-icon">🎼</div>
+
+            <h1>Create Music with AI</h1>
+
+            <p>
+                Experience music created using a trained
+                LSTM deep learning model.
+            </p>
+
+            <div class="music-card">
+                <div class="wave">♫ ♪ ♬ ♪ ♫</div>
+
+                <h2>Your AI Music Studio</h2>
+
+                <p>
+                    Generate a fresh musical composition
+                    and download it as a MIDI file.
+                </p>
+
+                <form action="/generate" method="POST">
+                    <button type="submit" class="generate-btn">
+                        ✨ Generate New Music
+                    </button>
+                </form>
+
+                <a href="/download" class="download-btn">
+                    ⬇ Download Music
+                </a>
+
+                <p class="format">Output format: MIDI (.mid)</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>AI Music Generation | CodeAlpha Internship</p>
+        <p>Created using Python, TensorFlow and LSTM</p>
+    </footer>
+
+</body>
+</html>
